@@ -1,0 +1,10 @@
+[{
+  "_id": 0,
+  "quoteId": 0,
+  "policyNumber": 0,
+  "userDetails": "",
+  "productType": "",
+  "paymentStatus": "",
+  "issuedAt": "",
+  "status": ""
+}]
