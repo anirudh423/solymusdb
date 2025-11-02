@@ -1,0 +1,24 @@
+[{
+  "_id": 0,
+  "name": "",
+  "address": "",
+  "city": "",
+  "state": "",
+  "pincode": "",
+  "services": "",
+  "phone": "",
+  "lat": "",
+  "lng": ""
+},
+{
+  "_id": 103,
+  "name": "777fe221cc57ecdbe9484aa462bdb6151fc98ddf9be34786bd9483b37dd29258",
+  "address": "07966a0728b0b4fc2e8df1f4f156ba25",
+  "city": "accbd8575d1d93840cf89872babe5ba3",
+  "state": "a94280b4d38ea7a93d8817b4dd02a071",
+  "pincode": "462478516f78cafaa2b6fe7fa9aae811",
+  "services": "8beb20bcf8e267bfdf2b099b711204c8",
+  "phone": "aa69bf31b22e9b0a9e29016f4b86d435",
+  "lat": "edf5eaedfb1f6ac7e64198f66c993a2c",
+  "lng": "47b16130dda7ce88d322f0945eea5b9a"
+}]
